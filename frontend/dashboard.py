@@ -435,22 +435,22 @@ if page_name == "Dashboard":
         with col1:
             if st.button("📅 View Expiring", use_container_width=True):
                 st.session_state.target_page = "Alerts"
-                st.rerun()
+                st.experimental_rerun()
         
         with col2:
             if st.button("📦 Check Stock", use_container_width=True):
                 st.session_state.target_page = "Inventory"
-                st.rerun()
+                st.experimental_rerun()
         
         with col3:
             if st.button("➕ Add Medicine", use_container_width=True):
                 st.session_state.target_page = "Add Medicine"
-                st.rerun()
+                st.experimental_rerun()
         
         with col4:
             if st.button("📈 View Analytics", use_container_width=True):
                 st.session_state.target_page = "Analytics"
-                st.rerun()
+                st.experimental_rerun()
     
     else:
         st.markdown("""
@@ -493,7 +493,7 @@ elif page_name == "Scan Medicine":
                     if result:
                         st.session_state.detection_result = result
                         st.success("✅ Detection complete!")
-                        st.rerun()
+                        st.experimental_rerun()
                     else:
                         st.error("❌ Detection failed. Please try another image or check backend connection.")
     
@@ -755,7 +755,7 @@ elif page_name == "Inventory":
                     
                     if success:
                         st.success(f"✅ Stock updated for {selected_medicine}")
-                        st.rerun()
+                        st.experimental_rerun()
                     else:
                         st.error("❌ Failed to update stock")
                 else:

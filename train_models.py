@@ -1,4 +1,4 @@
-train_models.py """
+"""
 Training Script for Medicine Inventory System
 Run this to train your models before starting the application
 """
